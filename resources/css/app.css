@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* kalau mau custom font atau style kecil-kecilan bisa langsung tulis di bawah */
+body {
+  font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+               'Apple Color Emoji', 'Segoe UI Emoji',
+               'Segoe UI Symbol', 'Noto Color Emoji';
+}
